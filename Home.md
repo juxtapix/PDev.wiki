@@ -5,7 +5,7 @@ Pedro Oliveira
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/in-person-help/office-hours/)  
 NYU ITP, Fall 2023  
-**Tue 3:20 - 6:15 (EST)**  
+**Tue 6:00 - 8:30 (EST)**  
 
 
 ## Overview
@@ -18,60 +18,64 @@ This particular studio is appropriate for projects in the area of interactive ar
 
 ## Syllabus
 
-#### #1: Introduction (09/09/20)
+#### #1: Introduction (09/05/23)
 - Goals and Requirements
 - Designing with constraints & frameworks
 - In-Class Workshop: *Ideation & Constraints*
 
-#### #2: Beyond Initial Ideation
+#### #2: Beyond Initial Ideation (09/12/23)
 - Dreams & Aspirations
 - Plans & Challenges
 - In-Class Workshop: *Idea Mapping*
 
-#### #3: Early Sketches
+#### #3: Early Sketches (09/19/23)
 - Visual Thinking
 - Sketching
 - In-Class Workshop: *Pitch Deck*
 
 
-#### #4: First Pitch (09/28/20)
+#### #4: First Pitch (09/26/23)
 - Pitch your idea
 
-#### #5: Prototyping (10/05/20)
+#### #5: Prototyping (10/03/23)
 - How to Prototype
 - In-Class Workshop: *Prototyping*
 
-#### #6: Desk Critique (11/02/20)
+<br>
+   
+:warning:  **Legislative Holiday - No class (10/10/23)** <br><br>      
+
+#### #6: Desk Critique (10/17/23)
 - Concept Development
 
-#### #7: Pin-Up (10/19/20)
+#### #7: Pin-Up (10/24/23)
 - Project milestone: Proof of Concept
 
-#### #8: World Setting (10/12/20)
+#### #8: World Setting (10/31/23)
 - In which world will your project live?
 - How to explain and support your Idea?
 
-#### #9: Desk Critique (11/02/20)
+#### #9: Desk Critique (11/07/23)
 - Project milestone: Iteration
 
-#### #10: Interaction and Engagement (11/09/20)
+#### #10: Interaction and Engagement (11/14/23)
 - Interaction and Audience engagement
 - Work-session: In class
 
-#### #11: Playtest (11/09/20)
+#### #11: Playtest (11/21/23)
 - How do you Playtest?
 - 1:1 Playtest session
 - Project milestone: Look and Feel
 
-#### #12: Desk Critique (11/02/20)
+#### #12: Desk Critique (11/28/23)
 - Project milestone: Tweaks
 
-#### #13: The Deck (11/16/20)
+#### #13: The Deck (12/05/23)
 - The Devil is in the details.
 - How to present your project.
 - Work-session: In class
 
-#### #14: Final (11/23/20)
+#### #14: Final (12/12/23)
 - Project milestone: Presentation and Final Critique
 
 <br>
