@@ -88,7 +88,7 @@ This particular studio is appropriate for projects in the area of interactive ar
 ## Requirements
 
 #### PRE-REQUISITES
-Pre-requisites include an open mind, the drive to make and collaborate.
+Pre-requisites include an open mind, and the drive to make.
 
 #### EQUIPMENT
 You will need a modern laptop (4 years old or younger is a good rule of thumb), with Adobe Photoshop, Adobe Illustrator and Adobe After Effects installed.
