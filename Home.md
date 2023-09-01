@@ -15,6 +15,7 @@ This is a production heavy four-credit studio class, where students will be requ
 
 This particular studio is appropriate for projects in the area of interactive art, new media art, programing, physical computing and digital fabrication.
 
+<br><br>
 
 ## Syllabus
 
