@@ -90,24 +90,12 @@ This particular studio is appropriate for projects in the area of interactive ar
 #### PRE-REQUISITES
 Pre-requisites include an open mind, and the drive to make.
 
-#### EQUIPMENT
-You will need a modern laptop (4 years old or younger is a good rule of thumb), with Adobe Photoshop, Adobe Illustrator and Adobe After Effects installed.
-
-#### COURSE TEXTS and MATERIALS
-
-Title: Understanding Comics: The Invisible Art
-Author: Scott McCloud
-ISBN: 006097625X
-Publisher: William Morrow Paperbacks
-Publication Date: April 27, 1994
-Edition: 1st
-
 
 #### GRADING AND ATTENDANCE
 
-30% Participation
-50% Project Development
-20% Documentation
+30% Participation   
+50% Project Development   
+20% Documentation   
 
 
 More than two absences will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
