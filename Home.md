@@ -106,7 +106,7 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
 
 #### TEACHING STYLE
-Classes will be a mixture of synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
+Classes will be a mixture of synchronous lectures, workshops, pinups, and desk critiques.
 
 #### INCLUSIVITY
 This class it is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
