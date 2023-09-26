@@ -10,6 +10,7 @@ _Cut_
 - [Box cutter](https://www.dickblick.com/products/olfa-snap-off-blade-utility-knife/)
 - [X-acto knife](https://www.dickblick.com/products/x-acto-1-knife/)
 - [Metal ruler](https://www.dickblick.com/products/alumicutter-rulers/)
+- [Cutting Mat](https://www.amazon.com/US-Art-Supply-Professional-Scrapbooking/dp/B00L5I8RKQ/ref=sr_1_17?keywords=cutting+mat&qid=1583951607&sr=8-17)
 
 _Glue / Tape_
 - [Masking tape - tan](https://www.amazon.com/Scotch-Office-Masking-4-Inch-YardsTan/dp/B00347A8FS/ref=sxin_4_ac_d_rm?ac_md=0-0-bWFza2luZyB0YXBl-ac_d_rm&cv_ct_cx=masking+tape&keywords=masking+tape&pd_rd_i=B00347A8FS&pd_rd_r=9ac0a2ff-e54f-47db-b309-ab3f982c13b4&pd_rd_w=q6GPm&pd_rd_wg=IghD5&pf_rd_p=de19e82a-2d83-4ae8-9f5c-212586b8b9a0&pf_rd_r=5J6YYWTDFW9FYYAEVXCB&psc=1&qid=1583944809)
@@ -28,7 +29,6 @@ _Mechanisms_
 _Optional_   
 - [Worbla - black or tan](https://www.dickblick.com/products/worblas-finest-art/)
 - [Heat gun / hair dryer](https://www.dickblick.com/products/wagner-studio-heat-tools/)
-- [Cutting Mat](https://www.amazon.com/US-Art-Supply-Professional-Scrapbooking/dp/B00L5I8RKQ/ref=sr_1_17?keywords=cutting+mat&qid=1583951607&sr=8-17)
 
 ### Cardboard Resources
 
