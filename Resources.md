@@ -18,7 +18,7 @@ _Glue / Tape_
 - [Glue](https://www.amazon.com/Delta-108-Premium-Fabric-8-Ounce/dp/B0009GID0O/ref=sr_1_2?keywords=glue+sobo&qid=1583945017&sr=8-2)
 - [Hot glue gun / glue sticks](https://www.amazon.com/Glue-Surebonder-Mini-Temperature-Sticks/dp/B081K8PY3N/ref=sr_1_2_sspa?crid=1VOLCRWH6PYT&keywords=hot+glue+gun&qid=1583945041&sprefix=hot+glue%2Caps%2C167&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFZTkFONkpGTzRNVEcmZW5jcnlwdGVkSWQ9QTA4NjE0NzJLM0NIWTQxVFVHMTcmZW5jcnlwdGVkQWRJZD1BMTAzOTg5MDMwTUZNWklGUDVJTlUmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 
-_Mechanisms_
+_Mechanisms (Optional)_
 
 - [Fishing wire](https://www.amazon.com/Beadalon-Supplemax-Stringing-Material-Monofilament/dp/B006DRFACW/ref=sr_1_6?keywords=fishing+wire&qid=1583943133&sr=8-6)
 - [Chicago screws](https://www.amazon.com/Chicago-Screws-Plain-Pcs-Silver/dp/B00355AN4U)
@@ -26,7 +26,7 @@ _Mechanisms_
 - [Plastic Pop Rivets for Cardboard](https://www.adafruit.com/product/3822)
 
 
-_Optional_   
+_Wearable (Optional)_   
 - [Worbla - black or tan](https://www.dickblick.com/products/worblas-finest-art/)
 - [Heat gun / hair dryer](https://www.dickblick.com/products/wagner-studio-heat-tools/)
 
