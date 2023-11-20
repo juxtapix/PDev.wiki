@@ -62,11 +62,11 @@ This particular studio is appropriate for projects in the area of interactive ar
 #### #10: Playtest (11/14/23)
 - How do you Playtest?
 - 1:1 Playtest session
-- Project milestone: Look and Feel
 
 #### #11: Interaction and Engagement(11/21/23)
 - Interaction and Audience engagement
 - Work-session: In class
+- Project milestone: Look and Feel
 
 #### #12: Desk Critique (11/28/23)
 - Project milestone: Tweaks
