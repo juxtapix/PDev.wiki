@@ -133,5 +133,5 @@ Academic accommodations are available for students with documented disabilities.
 Your health and safety are a priority at NYU.  If you experience any health or mental health issues during this course, we encourage you to utilize the support services of the 24/7  NYUWellness Exchange 212-443-9999.
 
 #### PRIVACY
-This is a safe space where everyone is welcome to participate, learn and share. Students are expected to respect each others privacy, both on-line and in-person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
+This is a space where everyone is welcome to participate, learn and share. Students are expected to respect each others privacy, both on-line and in-person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
 Recordings will be made for accommodation purposes only and will not be published online or shared otherwise.
