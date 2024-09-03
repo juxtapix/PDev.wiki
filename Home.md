@@ -19,64 +19,64 @@ This particular studio is appropriate for projects in the area of interactive ar
 
 ## Syllabus
 
-#### #1: Introduction (09/05/23)
+#### #1: Introduction (09/03/24)
 - Goals and Requirements
 - Designing with constraints & frameworks
 - In-Class Workshop: *Ideation & Constraints*
 
-#### #2: Beyond Initial Ideation (09/12/23)
+#### #2: Beyond Initial Ideation (09/10/24)
 - Dreams & Aspirations
 - Plans & Challenges
 - In-Class Workshop: *Idea Mapping*
 
-#### #3: Early Sketches (09/19/23)
+#### #3: Early Sketches (09/17/24)
 - Visual Thinking
 - Sketching
 - In-Class Workshop: *Pitch Deck*
 
 
-#### #4: First Pitch (09/26/23)
+#### #4: First Pitch (09/24/24)
 - Pitch your idea
 
-#### #5: Prototyping (10/03/23)
+#### #5: Prototyping (10/01/24)
 - How to Prototype
-- In-Class Workshop: *Prototyping*
+- In-Class Workshop: *Prototyping*   
+
+#### #6: Desk Critique (10/08/24)
+- Concept Development
 
 <br>
    
-:warning:  **Legislative Holiday - No class (10/10/23)** <br><br>      
+:warning:  **Legislative Holiday - No class (10/15/24)** <br><br>   
 
-#### #6: Desk Critique (10/17/23)
-- Concept Development
-
-#### #7: Pin-Up (10/24/23)
+#### #7: Pin-Up (10/22/24)
 - Project milestone: Proof of Concept
 
-#### #8: World Setting (10/31/23)
+#### #8: World Setting (10/29/24)
 - In which world will your project live?
 - How to explain and support your Idea?
 
-#### #9: Desk Critique (11/07/23)
+#### #9: Desk Critique (11/05/24)
 - Project milestone: Iteration
 
-#### #10: Playtest (11/14/23)
+#### #10: Playtest (11/12/24)
 - How do you Playtest?
 - 1:1 Playtest session
 
-#### #11: Interaction and Engagement(11/21/23)
+#### #11: Interaction and Engagement(11/19/24)
 - Interaction and Audience engagement
 - Work-session: In class
 - Project milestone: Look and Feel
 
-#### #12: Desk Critique (11/28/23)
+#### #12: Desk Critique (11/26/24)
 - Project milestone: Tweaks
 
-#### #13: The Deck (12/05/23)
+#### #13: The Deck (12/03/24)
 - The Devil is in the details.
 - How to present your project.
 - Work-session: In class
 
-#### #14: Final (12/12/23)
+#### #14: Final (12/10/24)
 - Project milestone: Presentation and Final Critique
 
 <br>
