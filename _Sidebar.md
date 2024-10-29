@@ -6,4 +6,5 @@
 ## [Class 05](05.-Prototyping)
 ## [Class 06](06.-Desk-Critique)
 ## [Class 07](07.-Pin‐Up)
+## [Class 08](08.-World‐setting)
 ## [Blogs](Blogs)
