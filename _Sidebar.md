@@ -7,4 +7,5 @@
 ## [Class 06](06.-Desk-Critique)
 ## [Class 07](07.-Pin‐Up)
 ## [Class 08](08.-World‐setting)
+## [Class 09](09.-Desk-Critique)
 ## [Blogs](Blogs)
