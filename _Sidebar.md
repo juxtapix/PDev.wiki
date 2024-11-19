@@ -9,4 +9,5 @@
 ## [Class 08](08.-World‐setting)
 ## [Class 09](09.-Desk-Critique)
 ## [Class 10](10.-Playtest)
+## [Class 11](11.-Interaction-and-Engagement)
 ## [Blogs](Blogs)
