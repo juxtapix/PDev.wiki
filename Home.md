@@ -19,64 +19,64 @@ This particular studio is appropriate for projects in the area of interactive ar
 
 ## Syllabus
 
-#### #1: Introduction (09/03/24)
+#### #1: Introduction (09/02/25)
 - Goals and Requirements
 - Designing with constraints & frameworks
 - In-Class Workshop: *Ideation & Constraints*
 
-#### #2: Beyond Initial Ideation (09/10/24)
+#### #2: Beyond Initial Ideation (09/09/25)
 - Dreams & Aspirations
 - Plans & Challenges
 - In-Class Workshop: *Idea Mapping*
 
-#### #3: Early Sketches (09/17/24)
+#### #3: Early Sketches (09/16/26)
 - Visual Thinking
 - Sketching
 - In-Class Workshop: *Pitch Deck*
 
 
-#### #4: First Pitch (09/24/24)
+#### #4: First Pitch (09/23/25)
 - Pitch your idea
 
-#### #5: Prototyping (10/01/24)
+#### #5: Prototyping (09/30/25)
 - How to Prototype
 - In-Class Workshop: *Prototyping*   
 
-#### #6: Desk Critique (10/08/24)
+#### #6: Desk Critique (10/07/25)
 - Concept Development
 
 <br>
    
-:warning:  **Legislative Holiday - No class (10/15/24)** <br><br>   
+:warning:  **Legislative Holiday - No class (10/14/25)** <br><br>   
 
-#### #7: Pin-Up (10/22/24)
+#### #7: Pin-Up (10/21/25)
 - Project milestone: Proof of Concept
 
-#### #8: World Setting (10/29/24)
+#### #8: World Setting (10/28/25)
 - In which world will your project live?
 - How to explain and support your Idea?
 
-#### #9: Desk Critique (11/05/24)
+#### #9: Desk Critique (11/04/25)
 - Project milestone: Iteration
 
-#### #10: Playtest (11/12/24)
+#### #10: Playtest (11/11/25)
 - How do you Playtest?
 - 1:1 Playtest session
 
-#### #11: Interaction and Engagement(11/19/24)
+#### #11: Interaction and Engagement(11/18/25)
 - Interaction and Audience engagement
 - Work-session: In class
 - Project milestone: Look and Feel
 
-#### #12: Desk Critique (11/26/24)
+#### #12: Desk Critique (11/25/25)
 - Project milestone: Tweaks
 
-#### #13: The Deck (12/03/24)
+#### #13: The Deck (12/02/25)
 - The Devil is in the details.
 - How to present your project.
 - Work-session: In class
 
-#### #14: Final (12/10/24)
+#### #14: Final (12/09/25)
 - Project milestone: Presentation and Final Critique
 
 <br>
