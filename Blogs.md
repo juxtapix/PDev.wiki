@@ -1,1 +1,2 @@
-Link: https://docs.google.com/spreadsheets/d/1Lpsn6d6gBqnAlPb9RFIsOlwpJkB8qJ4hBnHU64oOWk4/edit?usp=sharing
+Class Blogs:
+[Link](https://docs.google.com/spreadsheets/d/15XzuIN9Q7dj_Fdyazu-0y7Wphgz632ko-MsTBuNL-iA/edit?usp=sharing)
