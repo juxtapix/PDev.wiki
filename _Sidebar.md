@@ -1,4 +1,5 @@
 ## [Syllabus](Home)
 ## [Class 01](01.-Design-Frameworks)
 ## [Class 02](02.-Beyond-Initial-Ideation)
+## [Class 03](03.-Early-Sketches)
 ## [Blogs](Blogs)
