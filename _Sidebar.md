@@ -4,3 +4,4 @@
 ## [Class 03](03.-Early-Sketches)
 ## [Class 04](04.-Pitch-Deck)
 ## [Blogs](Blogs)
+## [Resources](Resources)
