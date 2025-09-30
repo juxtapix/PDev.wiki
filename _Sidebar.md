@@ -3,5 +3,6 @@
 ## [Class 02](02.-Beyond-Initial-Ideation)
 ## [Class 03](03.-Early-Sketches)
 ## [Class 04](04.-Pitch-Deck)
+## [ Class 05](05.-Prototyping)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
