@@ -8,5 +8,6 @@
 ## [Class 07](07.-Pin‐Up)
 ## [Class 08](08.-World‐setting)
 ## [Class 09](09.-Desk-Critique)
+## [Class 10](10.-Playtest)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
