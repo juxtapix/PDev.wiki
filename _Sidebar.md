@@ -10,5 +10,6 @@
 ## [Class 09](09.-Desk-Critique)
 ## [Class 10](10.-Playtest)
 ## [Class 11](11.-Interaction-and-Engagement)
+## [Class 12](12.-Desk-Critique)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
