@@ -4,7 +4,7 @@
 Pedro Oliveira  
 pedro . itp (at) nyu . edu  
 [Office hours](https://calendar.app.google/YkYRCZxbWgKaqE1K6)    
-NYU ITP, Fall 2025  
+NYU ITP, Fall 2026  
 **Tue 3:20PM - 5:50PM**
 
 
