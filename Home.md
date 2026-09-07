@@ -19,64 +19,60 @@ This particular studio is appropriate for projects in the area of interactive ar
 
 ## Syllabus
 
-#### #1: Introduction (09/02/25)
+#### #1: Introduction 
 - Goals and Requirements
 - Designing with constraints & frameworks
 - In-Class Workshop: *Ideation & Constraints*
 
-#### #2: Beyond Initial Ideation (09/09/25)
+#### #2: Beyond Initial Ideation 
 - Dreams & Aspirations
 - Plans & Challenges
 - In-Class Workshop: *Idea Mapping*
 
-#### #3: Early Sketches (09/16/26)
+#### #3: Early Sketches 
 - Visual Thinking
 - Sketching
 - In-Class Workshop: *Pitch Deck*
 
 
-#### #4: First Pitch (09/23/25)
+#### #4: First Pitch 
 - Pitch your idea
 
 #### #5: Prototyping (09/30/25)
 - How to Prototype
 - In-Class Workshop: *Prototyping*   
 
-#### #6: Desk Critique (10/07/25)
-- Concept Development
+#### #6: Desk Critique 
+- Concept Development 
 
-<br>
-   
-:warning:  **Legislative Holiday - No class (10/14/25)** <br><br>   
-
-#### #7: Pin-Up (10/21/25)
+#### #7: Pin-Up 
 - Project milestone: Proof of Concept
 
-#### #8: World Setting (10/28/25)
+#### #8: World Setting 
 - In which world will your project live?
 - How to explain and support your Idea?
 
-#### #9: Desk Critique (11/04/25)
+#### #9: Desk Critique 
 - Project milestone: Iteration
 
-#### #10: Playtest (11/11/25)
+#### #10: Playtest 
 - How do you Playtest?
 - 1:1 Playtest session
 
-#### #11: Interaction and Engagement(11/18/25)
+#### #11: Interaction and Engagement 
 - Interaction and Audience engagement
 - Work-session: In class
 - Project milestone: Look and Feel
 
-#### #12: Desk Critique (11/25/25)
+#### #12: Desk Critique 
 - Project milestone: Tweaks
 
-#### #13: The Deck (12/02/25)
+#### #13: The Deck 
 - The Devil is in the details.
 - How to present your project.
 - Work-session: In class
 
-#### #14: Final (12/09/25)
+#### #14: Final 
 - Project milestone: Presentation and Final Critique
 
 <br>
