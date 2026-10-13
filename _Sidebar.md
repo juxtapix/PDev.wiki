@@ -4,5 +4,6 @@
 ## [Class 03](03.-Early-Sketches)
 ## [Class 04](04.-Pitch-Deck)
 ## [Class 05](05.-Prototyping)
+## [Class 06](06. Desk Critique)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
