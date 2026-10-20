@@ -5,5 +5,6 @@
 ## [Class 04](04.-Pitch-Deck)
 ## [Class 05](05.-Prototyping)
 ## [Class 06](06.-Desk-Critique)
+## [Class 07](07.-Pin‐Up)
 ## [Blogs](Blogs)
 ## [Resources](Resources)
